@@ -1,0 +1,2 @@
+# kalshibot
+trading bot
